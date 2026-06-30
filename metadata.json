@@ -1,0 +1,6 @@
+{
+  "name": "RG Movies",
+  "description": "Premium Movie Streaming Website with personalized favorites, history, settings, and interactive video player",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
